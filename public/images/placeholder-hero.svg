@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1a1a"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <radialGradient id="luz" cx="0.7" cy="0.25" r="0.6">
+      <stop offset="0" stop-color="#c9a227" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#c9a227" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#fundo)"/>
+  <rect width="1200" height="900" fill="url(#luz)"/>
+  <rect x="180" y="640" width="840" height="30" rx="15" fill="#2a2a2a"/>
+  <rect x="520" y="300" width="160" height="340" rx="20" fill="#202020" stroke="#c9a227" stroke-opacity="0.5" stroke-width="3"/>
+  <path d="M300 640 V520 Q300 440 380 420 L560 380 V640 Z" fill="#262626" stroke="#c9a227" stroke-opacity="0.35" stroke-width="3"/>
+  <path d="M900 640 V520 Q900 440 820 420 L640 380 V640 Z" fill="#262626" stroke="#c9a227" stroke-opacity="0.35" stroke-width="3"/>
+  <circle cx="600" cy="230" r="70" fill="none" stroke="#c9a227" stroke-width="4" stroke-opacity="0.7"/>
+  <rect x="150" y="120" width="60" height="520" rx="30" fill="#c9a227" fill-opacity="0.12"/>
+  <rect x="990" y="120" width="60" height="520" rx="30" fill="#c9a227" fill-opacity="0.12"/>
+</svg>

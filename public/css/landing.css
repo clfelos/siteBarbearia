@@ -1,0 +1,193 @@
+:root {
+    --barbearia-ouro: #c9a227;
+    --barbearia-ouro-escuro: #a7851c;
+    --barbearia-fundo: #0d0d0d;
+    --barbearia-superficie: #161616;
+    --bs-body-font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --bs-link-color: var(--barbearia-ouro);
+    --bs-link-hover-color: #e0bc4a;
+    --bs-body-bg: var(--barbearia-fundo);
+    --bs-body-color: #f5f5f5;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+
+body.barbearia-body {
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand {
+    font-family: 'Oswald', 'Inter', sans-serif;
+    letter-spacing: 0.02em;
+}
+
+.skip-link:focus {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 2000;
+}
+
+.section-padding {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+}
+
+@media (min-width: 992px) {
+    .section-padding {
+        padding-top: 6rem;
+        padding-bottom: 6rem;
+    }
+}
+
+.section-dark {
+    background-color: var(--barbearia-superficie);
+}
+
+.text-gold {
+    color: var(--barbearia-ouro) !important;
+}
+
+.border-gold {
+    border-color: var(--barbearia-ouro) !important;
+}
+
+.eyebrow {
+    color: var(--barbearia-ouro);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+}
+
+.btn-gold {
+    --bs-btn-color: #0d0d0d;
+    --bs-btn-bg: var(--barbearia-ouro);
+    --bs-btn-border-color: var(--barbearia-ouro);
+    --bs-btn-hover-color: #0d0d0d;
+    --bs-btn-hover-bg: #d9b43a;
+    --bs-btn-hover-border-color: #d9b43a;
+    --bs-btn-active-color: #0d0d0d;
+    --bs-btn-active-bg: var(--barbearia-ouro-escuro);
+    --bs-btn-active-border-color: var(--barbearia-ouro-escuro);
+    --bs-btn-focus-shadow-rgb: 201, 162, 39;
+    --bs-btn-font-weight: 600;
+    transition: transform 0.2s ease;
+}
+
+.btn-gold:hover {
+    transform: translateY(-2px);
+}
+
+.btn-gold:focus-visible,
+.btn-outline-light:focus-visible,
+.navbar-toggler:focus-visible,
+.nav-link:focus-visible,
+.link-light:focus-visible {
+    outline: 2px solid var(--barbearia-ouro);
+    outline-offset: 3px;
+}
+
+.barbearia-header {
+    background-color: rgba(13, 13, 13, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(201, 162, 39, 0.15);
+}
+
+.barbearia-logo {
+    color: #f5f5f5 !important;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.barbearia-header .nav-link {
+    color: #d6d6d6;
+    font-weight: 500;
+}
+
+.barbearia-header .nav-link:hover {
+    color: var(--barbearia-ouro);
+}
+
+.hero {
+    min-height: 100vh;
+    padding-top: 6rem;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(201, 162, 39, 0.18), transparent 45%),
+        linear-gradient(180deg, #0d0d0d 0%, #141414 100%);
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.05;
+}
+
+.hero-figure img {
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(201, 162, 39, 0.25);
+    transition: transform 0.4s ease;
+}
+
+.hero-figure:hover img {
+    transform: scale(1.02);
+}
+
+.card-servico,
+.card-depoimento,
+.card-pacote {
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card-servico:hover,
+.card-depoimento:hover,
+.card-pacote:hover {
+    transform: translateY(-2px);
+    border-color: var(--barbearia-ouro) !important;
+}
+
+.card-pacote-destaque {
+    box-shadow: 0 0 0 1px var(--barbearia-ouro);
+}
+
+.etapa-numero {
+    flex-shrink: 0;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.75rem;
+    line-height: 1;
+    color: var(--barbearia-ouro);
+}
+
+.galeria-item {
+    overflow: hidden;
+    border-radius: 0.75rem;
+}
+
+.galeria-item img {
+    transition: transform 0.4s ease;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.03);
+}
+
+.mapa-barbearia {
+    min-height: 360px;
+    filter: grayscale(0.6) contrast(1.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
